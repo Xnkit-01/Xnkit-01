@@ -1,150 +1,169 @@
 <div align="center">
 
-# Hi, I'm Ankit Sharma 👋
+# Ankit Sharma
 
-### Cybersecurity • Networking • Open Source
+### Building cybersecurity projects while learning through hands-on practice.
 
-Learning by building real-world security projects.
+**Learn by Building. Grow by Sharing.**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=xnkit-sec&label=Profile%20Views&color=blue&style=flat)](https://github.com/xnkit-sec)
+---
+
+### 🎯 Current Mission
+
+> Complete **100 Cybersecurity Projects** while documenting everything I learn and sharing practical cybersecurity knowledge with the community.
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+# 🚀 The Journey
 
-- 🛡️ Cybersecurity Enthusiast
-- 🌐 Networking Learner
-- 💻 Building security-focused projects
-- 📚 Currently learning Offensive Security, Defensive Security, and Network Security
-- 🚀 Working toward becoming a Security Engineer
+Cybersecurity is best learned through **building**, **breaking**, **analyzing**, and **improving**.
 
----
+Instead of chasing certificates or completing isolated tutorials, I'm documenting my learning through a long-term project:
 
-## 🎯 Current Goals
+# ⭐ 100 Cybersecurity Projects
 
-- Complete 100 Cybersecurity Projects
-- Master Linux & Networking
-- Learn Web Application Security
-- Build Detection & Monitoring Labs
-- Contribute to Open Source Security Tools
-- Earn industry certifications
+A structured initiative covering
+
+- 🔴 Offensive Security
+- 🔵 Defensive Security
+- 🌐 Networking
+- ⚙️ Security Automation
+- 📊 Detection Engineering
+- 📝 Documentation
 
 ---
 
-## 🛠️ Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![Bash](https://img.shields.io/badge/Bash-black?style=for-the-badge&logo=gnubash)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
 
 ---
 
-### Cybersecurity
+# 🧭 Current Focus
 
-![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark)
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/Metasploit-00599C?style=for-the-badge)
+<table>
+<tr>
+<td>
 
----
+### 🔨 Building
 
-### Networking
+- 100 Cybersecurity Projects
+- Security Automation Scripts
+- Networking Labs
 
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-0085CA?style=for-the-badge)
+</td>
 
----
+<td>
 
-### Development
+### 📚 Learning
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+- Splunk
+- Detection Engineering
+- Python for Security
+- Blue Team Fundamentals
 
----
-
-## 📂 Featured Projects
-
-🔹 PhishLens
-
-Client-side phishing URL analyzer.
+</td>
+</tr>
+</table>
 
 ---
 
-🔹 StackIt
+# 🛠 Technology
 
-Minimal Q&A platform built with HTML, CSS and JavaScript.
+## Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,bash"/>
+
+</p>
 
 ---
 
-🔹 College Network Simulation
+## Platforms
 
-Enterprise-style campus network built using Cisco Packet Tracer.
+<p>
+
+<img src="https://skillicons.dev/icons?i=linux,windows"/>
+
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## Development
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode"/>
+
+</p>
+
+---
+
+## Security Toolkit
+
+| Area | Technologies |
+|------|--------------|
+| Offensive | Nmap • Burp Suite |
+| Defensive | Splunk *(Learning)* |
+| Networking | Cisco Packet Tracer |
+| Security | OWASP |
+
+---
+
+# 📌 Featured Repository
+
+## ⭐ 100 Cybersecurity Projects
+
+A collection of progressively challenging cybersecurity projects designed to strengthen practical skills through hands-on implementation.
+
+### Goals
+
+- Learn by building
+- Improve consistently
+- Document everything
+- Help others learn
+
+---
+
+# 📈 GitHub Analytics
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=xnkit-sec&show_icons=true&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=xnkit-sec&show_icons=true&hide_border=true&theme=github_dark"/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=xnkit-sec&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xnkit-sec&layout=compact&hide_border=true&theme=github_dark"/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=xnkit-sec&layout=compact&theme=tokyonight&hide_border=true)
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=xnkit-sec&theme=github-dark&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=xnkit-sec&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15)
-
-</div>
 
 ---
 
-## 📈 Contribution Graph
+# 💭 Philosophy
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=xnkit-sec&theme=tokyo-night)
-
----
-
-## 🎓 Learning Roadmap
-
-- Linux
-- Networking
-- Python
-- Bash Scripting
-- Web Security
-- Active Directory
-- Malware Analysis
-- Digital Forensics
-- Threat Hunting
-- Cloud Security
-
----
-
-## 📫 Connect
-
-- GitHub: https://github.com/xnkit-sec
+> **"The goal isn't to know every tool.  
+The goal is to understand security deeply enough to build, analyze, and improve systems with confidence."**
 
 ---
 
 <div align="center">
 
-### "Learn. Build. Break. Secure."
+## Every repository is another step forward.
 
-⭐ Thanks for visiting my profile!
+**Building one hundred cybersecurity projects.**
+
+One lesson.
+
+One repository.
+
+One step at a time.
 
 </div>
